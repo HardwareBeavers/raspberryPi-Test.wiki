@@ -1,6 +1,6 @@
 ## 今日のやったこと！
 
-####　買い出し
+###　買い出し
 
 - Raspberry pi　3
 - Raspberry pi-breadboard interface
@@ -9,7 +9,7 @@
 - raspberry pi用　センサーキット
 
 
-####　作業
+###　作業
 
 - 部品の仕分け
 - raspberry pi3を起動 
