@@ -7,6 +7,7 @@
 - LED3つ,PWMで点灯
 - VIM練習
 - 三色LED
+- PIN番号確認 https://pinout.xyz/pinout/wiringpi
 
 ## 宿題&課題
 
